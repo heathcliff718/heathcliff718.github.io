@@ -15,18 +15,7 @@ ShowBreadCrumbs: false
 
 ## 一年在做什么
 
-制定了一张覆盖 12 个月的学习路线图，分六个阶段推进：
-
-| 阶段 | 内容 |
-|------|------|
-| 数学与 ML 基础 | 线性代数、概率论、经典机器学习、训练直觉 |
-| 深度学习基本功 | PyTorch、CNN / RNN / Attention / Transformer 入门 |
-| 视觉与训练基本功 | CS231n、backprop、优化、regularization |
-| RL 理论基础 | MDP、Bellman、策略梯度、PPO |
-| LLM 核心 | Tokenizer、预训练、推理、评测（CS336 主线） |
-| MiniMind 改造 | SFT、DPO / GRPO 后训练，base → SFT → DPO 实验对比 |
-
-用的材料以 **D2L 动手学深度学习**、**CS231n**、**CS336** 为主线，**PRML** 和花书作为理论字典按需查阅，贯穿全年的项目是 **MiniMind**——一个可以从头跑通、读懂、改造的小型 LLM。
+从数学基础出发，沿 **D2L → CS231n → CS336** 主线推进，目标是建立从 tokenizer 到后训练的完整 LLM 认知体系。贯穿全年的动手项目是 **MiniMind**——一个足够小、可以从头跑通并改造的语言模型。
 
 ---
 
