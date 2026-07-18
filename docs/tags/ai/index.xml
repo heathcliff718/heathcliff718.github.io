@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AI on Heath&#39;s Blog</title>
+    <link>https://heathcliff718.github.io/tags/ai/</link>
+    <description>Recent content in AI on Heath&#39;s Blog</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 18 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://heathcliff718.github.io/tags/ai/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hello World</title>
+      <link>https://heathcliff718.github.io/posts/hello-world/</link>
+      <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://heathcliff718.github.io/posts/hello-world/</guid>
+      <description>&lt;h1 id=&#34;hello-world&#34;&gt;Hello World&lt;/h1&gt;
+&lt;p&gt;这是博客发布流程的测试文章。&lt;/p&gt;
+&lt;h2 id=&#34;关于本博客&#34;&gt;关于本博客&lt;/h2&gt;
+&lt;p&gt;记录 AI/ML 研究、技术探索与生活美学。&lt;/p&gt;
+&lt;p&gt;#AI #LLM&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
