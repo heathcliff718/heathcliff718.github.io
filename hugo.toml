@@ -1,4 +1,4 @@
-baseURL = "https://<YOUR_GITHUB_USERNAME>.github.io"
+baseURL = "https://heathcliff718.github.io"
 locale = "zh-CN"
 title = "Heath's Blog"
 theme = "PaperMod"
