@@ -7,5 +7,66 @@
     <generator>Hugo</generator>
     <language>zh-CN</language>
     <atom:link href="https://heathcliff718.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>https://heathcliff718.github.io/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://heathcliff718.github.io/about/</guid>
+      <description>&lt;h2 id=&#34;这里是谁&#34;&gt;这里是谁&lt;/h2&gt;
+&lt;p&gt;一个正在系统自学 AI/ML 的研究者。&lt;/p&gt;
+&lt;p&gt;不是在校学生，也不是科班出身的算法工程师——只是对大模型的底层运作方式感到好奇，然后认真地给自己规划了一年的学习路线，从线性代数一路走到 LLM 后训练。&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;一年在做什么&#34;&gt;一年在做什么&lt;/h2&gt;
+&lt;p&gt;制定了一张覆盖 12 个月的学习路线图，分六个阶段推进：&lt;/p&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;阶段&lt;/th&gt;
+					&lt;th&gt;内容&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;数学与 ML 基础&lt;/td&gt;
+					&lt;td&gt;线性代数、概率论、经典机器学习、训练直觉&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;深度学习基本功&lt;/td&gt;
+					&lt;td&gt;PyTorch、CNN / RNN / Attention / Transformer 入门&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;视觉与训练基本功&lt;/td&gt;
+					&lt;td&gt;CS231n、backprop、优化、regularization&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;RL 理论基础&lt;/td&gt;
+					&lt;td&gt;MDP、Bellman、策略梯度、PPO&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;LLM 核心&lt;/td&gt;
+					&lt;td&gt;Tokenizer、预训练、推理、评测（CS336 主线）&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;MiniMind 改造&lt;/td&gt;
+					&lt;td&gt;SFT、DPO / GRPO 后训练，base → SFT → DPO 实验对比&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;用的材料以 &lt;strong&gt;D2L 动手学深度学习&lt;/strong&gt;、&lt;strong&gt;CS231n&lt;/strong&gt;、&lt;strong&gt;CS336&lt;/strong&gt; 为主线，&lt;strong&gt;PRML&lt;/strong&gt; 和花书作为理论字典按需查阅，贯穿全年的项目是 &lt;strong&gt;MiniMind&lt;/strong&gt;——一个可以从头跑通、读懂、改造的小型 LLM。&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;为什么写博客&#34;&gt;为什么写博客&lt;/h2&gt;
+&lt;p&gt;学习路线规划好之后，真正难的是&lt;strong&gt;输出&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;每周要有可见产出——一个 notebook、一张 loss curve、一篇源码阅读笔记，或者一个 GitHub commit。这个博客是其中一种输出形式：把 Obsidian 里的草稿整理成公开可读的文章，逼自己把模糊的理解变成清晰的表达。&lt;/p&gt;
+&lt;p&gt;会写的内容大概包括：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;LLM 核心组件的原理与实现（Tokenizer、位置编码、Attention、Normalization……）&lt;/li&gt;
+&lt;li&gt;论文精读笔记（Transformer、LoRA、DPO、GRPO 等）&lt;/li&gt;
+&lt;li&gt;CS336 / CS231n 课程的学习记录与实验复盘&lt;/li&gt;
+&lt;li&gt;偶尔的工具向文章，比如这个博客本身是怎么搭起来的&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;一年后想到哪里&#34;&gt;一年后想到哪里&lt;/h2&gt;
+&lt;p&gt;年底的目标很具体：&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

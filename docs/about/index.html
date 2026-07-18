@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>About | Heath&#39;s Blog</title>
+<meta name="keywords" content="">
+<meta name="description" content="这里是谁
+一个正在系统自学 AI/ML 的研究者。
+不是在校学生，也不是科班出身的算法工程师——只是对大模型的底层运作方式感到好奇，然后认真地给自己规划了一年的学习路线，从线性代数一路走到 LLM 后训练。
+
+一年在做什么
+制定了一张覆盖 12 个月的学习路线图，分六个阶段推进：
+
+	
+			
+					阶段
+					内容
+			
+	
+	
+			
+					数学与 ML 基础
+					线性代数、概率论、经典机器学习、训练直觉
+			
+			
+					深度学习基本功
+					PyTorch、CNN / RNN / Attention / Transformer 入门
+			
+			
+					视觉与训练基本功
+					CS231n、backprop、优化、regularization
+			
+			
+					RL 理论基础
+					MDP、Bellman、策略梯度、PPO
+			
+			
+					LLM 核心
+					Tokenizer、预训练、推理、评测（CS336 主线）
+			
+			
+					MiniMind 改造
+					SFT、DPO / GRPO 后训练，base → SFT → DPO 实验对比
+			
+	
+
+用的材料以 D2L 动手学深度学习、CS231n、CS336 为主线，PRML 和花书作为理论字典按需查阅，贯穿全年的项目是 MiniMind——一个可以从头跑通、读懂、改造的小型 LLM。
+
+为什么写博客
+学习路线规划好之后，真正难的是输出。
+每周要有可见产出——一个 notebook、一张 loss curve、一篇源码阅读笔记，或者一个 GitHub commit。这个博客是其中一种输出形式：把 Obsidian 里的草稿整理成公开可读的文章，逼自己把模糊的理解变成清晰的表达。
+会写的内容大概包括：
+
+LLM 核心组件的原理与实现（Tokenizer、位置编码、Attention、Normalization……）
+论文精读笔记（Transformer、LoRA、DPO、GRPO 等）
+CS336 / CS231n 课程的学习记录与实验复盘
+偶尔的工具向文章，比如这个博客本身是怎么搭起来的
+
+
+一年后想到哪里
+年底的目标很具体：">
+<meta name="author" content="">
+<link rel="canonical" href="https://heathcliff718.github.io/about/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://heathcliff718.github.io/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://heathcliff718.github.io/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://heathcliff718.github.io/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://heathcliff718.github.io/apple-touch-icon.png">
+<link rel="mask-icon" href="https://heathcliff718.github.io/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="https://heathcliff718.github.io/about/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><meta property="og:url" content="https://heathcliff718.github.io/about/">
+  <meta property="og:site_name" content="Heath&#39;s Blog">
+  <meta property="og:title" content="About">
+  <meta property="og:description" content="这里是谁 一个正在系统自学 AI/ML 的研究者。
+不是在校学生，也不是科班出身的算法工程师——只是对大模型的底层运作方式感到好奇，然后认真地给自己规划了一年的学习路线，从线性代数一路走到 LLM 后训练。
+一年在做什么 制定了一张覆盖 12 个月的学习路线图，分六个阶段推进：
+阶段 内容 数学与 ML 基础 线性代数、概率论、经典机器学习、训练直觉 深度学习基本功 PyTorch、CNN / RNN / Attention / Transformer 入门 视觉与训练基本功 CS231n、backprop、优化、regularization RL 理论基础 MDP、Bellman、策略梯度、PPO LLM 核心 Tokenizer、预训练、推理、评测（CS336 主线） MiniMind 改造 SFT、DPO / GRPO 后训练，base → SFT → DPO 实验对比 用的材料以 D2L 动手学深度学习、CS231n、CS336 为主线，PRML 和花书作为理论字典按需查阅，贯穿全年的项目是 MiniMind——一个可以从头跑通、读懂、改造的小型 LLM。
+为什么写博客 学习路线规划好之后，真正难的是输出。
+每周要有可见产出——一个 notebook、一张 loss curve、一篇源码阅读笔记，或者一个 GitHub commit。这个博客是其中一种输出形式：把 Obsidian 里的草稿整理成公开可读的文章，逼自己把模糊的理解变成清晰的表达。
+会写的内容大概包括：
+LLM 核心组件的原理与实现（Tokenizer、位置编码、Attention、Normalization……） 论文精读笔记（Transformer、LoRA、DPO、GRPO 等） CS336 / CS231n 课程的学习记录与实验复盘 偶尔的工具向文章，比如这个博客本身是怎么搭起来的 一年后想到哪里 年底的目标很具体：">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="About">
+  <meta name="twitter:description" content="这里是谁 一个正在系统自学 AI/ML 的研究者。
+不是在校学生，也不是科班出身的算法工程师——只是对大模型的底层运作方式感到好奇，然后认真地给自己规划了一年的学习路线，从线性代数一路走到 LLM 后训练。
+一年在做什么 制定了一张覆盖 12 个月的学习路线图，分六个阶段推进：
+阶段 内容 数学与 ML 基础 线性代数、概率论、经典机器学习、训练直觉 深度学习基本功 PyTorch、CNN / RNN / Attention / Transformer 入门 视觉与训练基本功 CS231n、backprop、优化、regularization RL 理论基础 MDP、Bellman、策略梯度、PPO LLM 核心 Tokenizer、预训练、推理、评测（CS336 主线） MiniMind 改造 SFT、DPO / GRPO 后训练，base → SFT → DPO 实验对比 用的材料以 D2L 动手学深度学习、CS231n、CS336 为主线，PRML 和花书作为理论字典按需查阅，贯穿全年的项目是 MiniMind——一个可以从头跑通、读懂、改造的小型 LLM。
+为什么写博客 学习路线规划好之后，真正难的是输出。
+每周要有可见产出——一个 notebook、一张 loss curve、一篇源码阅读笔记，或者一个 GitHub commit。这个博客是其中一种输出形式：把 Obsidian 里的草稿整理成公开可读的文章，逼自己把模糊的理解变成清晰的表达。
+会写的内容大概包括：
+LLM 核心组件的原理与实现（Tokenizer、位置编码、Attention、Normalization……） 论文精读笔记（Transformer、LoRA、DPO、GRPO 等） CS336 / CS231n 课程的学习记录与实验复盘 偶尔的工具向文章，比如这个博客本身是怎么搭起来的 一年后想到哪里 年底的目标很具体：">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "About",
+      "item": "https://heathcliff718.github.io/about/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "About",
+  "name": "About",
+  "description": "这里是谁 一个正在系统自学 AI/ML 的研究者。\n不是在校学生，也不是科班出身的算法工程师——只是对大模型的底层运作方式感到好奇，然后认真地给自己规划了一年的学习路线，从线性代数一路走到 LLM 后训练。\n一年在做什么 制定了一张覆盖 12 个月的学习路线图，分六个阶段推进：\n阶段 内容 数学与 ML 基础 线性代数、概率论、经典机器学习、训练直觉 深度学习基本功 PyTorch、CNN / RNN / Attention / Transformer 入门 视觉与训练基本功 CS231n、backprop、优化、regularization RL 理论基础 MDP、Bellman、策略梯度、PPO LLM 核心 Tokenizer、预训练、推理、评测（CS336 主线） MiniMind 改造 SFT、DPO / GRPO 后训练，base → SFT → DPO 实验对比 用的材料以 D2L 动手学深度学习、CS231n、CS336 为主线，PRML 和花书作为理论字典按需查阅，贯穿全年的项目是 MiniMind——一个可以从头跑通、读懂、改造的小型 LLM。\n为什么写博客 学习路线规划好之后，真正难的是输出。\n每周要有可见产出——一个 notebook、一张 loss curve、一篇源码阅读笔记，或者一个 GitHub commit。这个博客是其中一种输出形式：把 Obsidian 里的草稿整理成公开可读的文章，逼自己把模糊的理解变成清晰的表达。\n会写的内容大概包括：\nLLM 核心组件的原理与实现（Tokenizer、位置编码、Attention、Normalization……） 论文精读笔记（Transformer、LoRA、DPO、GRPO 等） CS336 / CS231n 课程的学习记录与实验复盘 偶尔的工具向文章，比如这个博客本身是怎么搭起来的 一年后想到哪里 年底的目标很具体：\n",
+  "keywords": [
+    
+  ],
+  "articleBody": "这里是谁 一个正在系统自学 AI/ML 的研究者。\n不是在校学生，也不是科班出身的算法工程师——只是对大模型的底层运作方式感到好奇，然后认真地给自己规划了一年的学习路线，从线性代数一路走到 LLM 后训练。\n一年在做什么 制定了一张覆盖 12 个月的学习路线图，分六个阶段推进：\n阶段 内容 数学与 ML 基础 线性代数、概率论、经典机器学习、训练直觉 深度学习基本功 PyTorch、CNN / RNN / Attention / Transformer 入门 视觉与训练基本功 CS231n、backprop、优化、regularization RL 理论基础 MDP、Bellman、策略梯度、PPO LLM 核心 Tokenizer、预训练、推理、评测（CS336 主线） MiniMind 改造 SFT、DPO / GRPO 后训练，base → SFT → DPO 实验对比 用的材料以 D2L 动手学深度学习、CS231n、CS336 为主线，PRML 和花书作为理论字典按需查阅，贯穿全年的项目是 MiniMind——一个可以从头跑通、读懂、改造的小型 LLM。\n为什么写博客 学习路线规划好之后，真正难的是输出。\n每周要有可见产出——一个 notebook、一张 loss curve、一篇源码阅读笔记，或者一个 GitHub commit。这个博客是其中一种输出形式：把 Obsidian 里的草稿整理成公开可读的文章，逼自己把模糊的理解变成清晰的表达。\n会写的内容大概包括：\nLLM 核心组件的原理与实现（Tokenizer、位置编码、Attention、Normalization……） 论文精读笔记（Transformer、LoRA、DPO、GRPO 等） CS336 / CS231n 课程的学习记录与实验复盘 偶尔的工具向文章，比如这个博客本身是怎么搭起来的 一年后想到哪里 年底的目标很具体：\n能从 token 到 logits 完整讲清楚 Transformer language model 能从零实现并训练一个 tiny Transformer LM 完成 MiniMind 的 SFT + DPO 后训练，写出三阶段实验对比报告 至少发布 2–3 篇有实质内容的技术文章 做不做得到，一年后见。\n",
+  "wordCount" : "98",
+  "inLanguage": "en",
+  "datePublished": "0001-01-01T00:00:00Z",
+  "dateModified": "0001-01-01T00:00:00Z",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://heathcliff718.github.io/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heath's Blog",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://heathcliff718.github.io/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="header-nav">
+        <div class="logo">
+            <a href="https://heathcliff718.github.io/" accesskey="h" title="Heath&#39;s Blog (Alt + H)">Heath&#39;s Blog</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="https://heathcliff718.github.io/posts/" title="Posts">
+                    <span>Posts</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://heathcliff718.github.io/about/" title="About">
+                    <span class="active">About</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      About
+    </h1>
+    <div class="post-meta">
+
+
+
+</div>
+  </header> 
+  <div class="post-content md-content"><h2 id="这里是谁">这里是谁<a hidden class="anchor" aria-hidden="true" href="#这里是谁">#</a></h2>
+<p>一个正在系统自学 AI/ML 的研究者。</p>
+<p>不是在校学生，也不是科班出身的算法工程师——只是对大模型的底层运作方式感到好奇，然后认真地给自己规划了一年的学习路线，从线性代数一路走到 LLM 后训练。</p>
+<hr>
+<h2 id="一年在做什么">一年在做什么<a hidden class="anchor" aria-hidden="true" href="#一年在做什么">#</a></h2>
+<p>制定了一张覆盖 12 个月的学习路线图，分六个阶段推进：</p>
+<table>
+	<thead>
+			<tr>
+					<th>阶段</th>
+					<th>内容</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>数学与 ML 基础</td>
+					<td>线性代数、概率论、经典机器学习、训练直觉</td>
+			</tr>
+			<tr>
+					<td>深度学习基本功</td>
+					<td>PyTorch、CNN / RNN / Attention / Transformer 入门</td>
+			</tr>
+			<tr>
+					<td>视觉与训练基本功</td>
+					<td>CS231n、backprop、优化、regularization</td>
+			</tr>
+			<tr>
+					<td>RL 理论基础</td>
+					<td>MDP、Bellman、策略梯度、PPO</td>
+			</tr>
+			<tr>
+					<td>LLM 核心</td>
+					<td>Tokenizer、预训练、推理、评测（CS336 主线）</td>
+			</tr>
+			<tr>
+					<td>MiniMind 改造</td>
+					<td>SFT、DPO / GRPO 后训练，base → SFT → DPO 实验对比</td>
+			</tr>
+	</tbody>
+</table>
+<p>用的材料以 <strong>D2L 动手学深度学习</strong>、<strong>CS231n</strong>、<strong>CS336</strong> 为主线，<strong>PRML</strong> 和花书作为理论字典按需查阅，贯穿全年的项目是 <strong>MiniMind</strong>——一个可以从头跑通、读懂、改造的小型 LLM。</p>
+<hr>
+<h2 id="为什么写博客">为什么写博客<a hidden class="anchor" aria-hidden="true" href="#为什么写博客">#</a></h2>
+<p>学习路线规划好之后，真正难的是<strong>输出</strong>。</p>
+<p>每周要有可见产出——一个 notebook、一张 loss curve、一篇源码阅读笔记，或者一个 GitHub commit。这个博客是其中一种输出形式：把 Obsidian 里的草稿整理成公开可读的文章，逼自己把模糊的理解变成清晰的表达。</p>
+<p>会写的内容大概包括：</p>
+<ul>
+<li>LLM 核心组件的原理与实现（Tokenizer、位置编码、Attention、Normalization……）</li>
+<li>论文精读笔记（Transformer、LoRA、DPO、GRPO 等）</li>
+<li>CS336 / CS231n 课程的学习记录与实验复盘</li>
+<li>偶尔的工具向文章，比如这个博客本身是怎么搭起来的</li>
+</ul>
+<hr>
+<h2 id="一年后想到哪里">一年后想到哪里<a hidden class="anchor" aria-hidden="true" href="#一年后想到哪里">#</a></h2>
+<p>年底的目标很具体：</p>
+<ol>
+<li>能从 token 到 logits 完整讲清楚 Transformer language model</li>
+<li>能从零实现并训练一个 tiny Transformer LM</li>
+<li>完成 MiniMind 的 SFT + DPO 后训练，写出三阶段实验对比报告</li>
+<li>至少发布 2–3 篇有实质内容的技术文章</li>
+</ol>
+<p>做不做得到，一年后见。</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="https://heathcliff718.github.io/">Heath&#39;s Blog</a></span> · 
+
+    
+    
+    <span>
+        Powered by
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var toplink = document.getElementById("top-link");
+    window.onscroll = function () {
+        const scrollThreshold = window.innerHeight;
+        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
+            toplink.classList.remove("hidden");
+        } else {
+            toplink.classList.add("hidden");
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>
